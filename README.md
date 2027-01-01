@@ -6,6 +6,7 @@ same log never duplicates rows.
 
 ```
 python tracereplay.py failures.jsonl --max-retries 2
+{"attempts": 3, "failed": 0, "replayed": 2}
 ```
 
 Each attempt is written to the `attempts` table so the retry history stays
